@@ -1,0 +1,6 @@
+# Cho phép tất cả Search Engine Bots cào toàn bộ dữ liệu trên trang
+User-agent: *
+Allow: /
+
+# Khai báo đường dẫn Sitemaps chính xác cho Googlebot
+Sitemap: https://xstddaiphat.edgeone.dev/sitemap.xml
